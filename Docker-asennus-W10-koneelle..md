@@ -3,7 +3,7 @@
 ```
 Käyttöjärjestelmä: Windows 10 Enterprise
 
-Keskusmuisti:4GB
+Keskusmuisti:8GB
 
 Prosessori ytimet: 4
 
@@ -43,8 +43,8 @@ Esimekkinä asetuksista --> Resources --> Advanced:
 
 ```
 CPUs:2
-Memory: 2.00GB
-Swap: 1 GB
+Memory: 4.00GB
+Swap: 2 GB
 Disc image size: 64GB
 ```
 
