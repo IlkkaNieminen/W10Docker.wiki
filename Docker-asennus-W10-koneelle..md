@@ -50,6 +50,22 @@ Disc image size: 64GB
 
 Docker:n suositus on vähintään 4GB muistia.
 
+## Docker sisällön lisääminen.
+
+Lisätään esimerkkinä ubuntu.
+
+Avaa komentokehote ja syötä komento:
+
+```docker pull ubuntu```
+
+Nyt Ubuntu on lisätty. Syötä komento:
+
+```run -it ubuntu```
+
+Olet nyt sisällä Ubuntussa.
+
+Sisällöt löytää myös työpöytäsovelluksesta.
+
 
 
 
