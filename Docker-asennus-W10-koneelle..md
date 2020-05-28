@@ -48,6 +48,10 @@ Swap: 2 GB
 Disc image size: 64GB
 ```
 
+Docker:n suositus on vähintään 4GB muistia.
+
+
+
 
 
 
