@@ -64,6 +64,8 @@ Nyt Ubuntu on lisätty. Syötä komento:
 
 Olet nyt sisällä Ubuntussa.
 
+Kokeile vaikka komentoa ```ls```
+
 Sisällöt löytää myös työpöytäsovelluksesta.
 
 
